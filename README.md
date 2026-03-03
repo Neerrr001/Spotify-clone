@@ -36,7 +36,6 @@ This project allows users to browse albums, play songs, control volume, and inte
 
 ---
 
-## 📸 Demo
 <h2>📸 Screenshots</h2>
 
 <h3>💻 Desktop</h3>
@@ -51,4 +50,3 @@ This project allows users to browse albums, play songs, control volume, and inte
 <img src="demo img/mobile1.png" width="300">
 
 ---
-
